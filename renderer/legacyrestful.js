@@ -104,7 +104,8 @@ module.exports = class legacyRestful {
         }
         // console.log(sqlStr)
         return this.sendRequest(sqlStr)
-    }
+   }
+
    useDatabase(dbName){
     this.database = dbName
    }
