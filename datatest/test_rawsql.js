@@ -5,6 +5,21 @@ var legacyRestful = require('../renderer/legacyrestful.js')
 
 var tr = new legacyRestful("121.36.56.117","6041","root","msl110918")
 
-tr.rawSql('select * from dianli1.node_7').then(a =>
+tr.rawSql('use dianli_test').then(a =>{
+    console.log(a)
+    tr.rawSql('SELECT ts from node_8').then(a =>
+        console.log(a)
+    )
+})
+
+tr.rawSqlWithDB('SELECT ts from node_8','dianli_test').then(a =>{
+    console.log(a)
+})
+
+
+
+tr.rawSql('SELECT ts from dianli_test.node_8').then(a =>
     console.log(a)
 )
+
+
