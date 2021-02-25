@@ -13,14 +13,14 @@ legacyGUI是一个基于electron构建的，针对时序数据库legacy的图形
 
 ### 下载最新版可执行文件：
 
-（待发布）
+[release v1.0.0](https://github.com/skye0207/legacyGUI/releases/tag/v1.0.0)
 
 ### 通过源代码运行开发版本：
 
 - 克隆项目: git clone https://github.com/skye0207/legacyGUI.git
 - 安装依赖: npm install
 - 启动开发版本: npm run start
-- 生成桌面应用（可选）: npm run make （生成在out文件夹下）
+- 生成桌面应用（可选）: npm run build （生成在dist文件夹下）
 
 ## 使用说明
 
@@ -36,7 +36,7 @@ legacyGUI是一个基于electron构建的，针对时序数据库legacy的图形
 
 ![Image text](https://github.com/skye0207/legacyGUI/blob/main/_img/3.png)
 
-可以通过点击添加数据库图标，进行添加数据库操作。可以在添加时选择数据库属性(具体属性含义请参考![legacy官方文档](https://www.legacydata.com/cn/documentation/legacy-sql#management))
+可以通过点击添加数据库图标，进行添加数据库操作。可以在添加时选择数据库属性(具体属性含义请参考[legacy官方文档](https://www.legacydata.com/cn/documentation/legacy-sql#management))
 
 ![Image text](https://github.com/skye0207/legacyGUI/blob/main/_img/5.png)
 
