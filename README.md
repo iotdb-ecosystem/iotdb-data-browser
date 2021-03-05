@@ -54,7 +54,7 @@ npm run build
 
 ![Image text](https://github.com/skye0207/legacyGUI/blob/main/_img/3.png)
 
-- Create databases. Specific attributes refering[legacy document](https://www.legacydata.com/cn/documentation/legacy-sql#management)
+- Create databases. Specific attributes refering [legacy document](https://www.legacydata.com/cn/documentation/legacy-sql#management)
 
 ![Image text](https://github.com/skye0207/legacyGUI/blob/main/_img/5.png)
 
