@@ -2,6 +2,7 @@
 
 > legacyGUI is a useful and simple desktop manager for [legacy](https://github.com/legacydata/legacy), compatible with Linux, windows, mac. It helps developer to observe and manipulate data easier when they use legacy as their Alot big data platform.
 
+[中文版](https://github.com/skye0207/legacyGUI/blob/main/README_.md)
 ## Features
 - Link to legacy, create and drop databases
 - show tables and surpertables, select data.
@@ -11,13 +12,13 @@
 
 ### Windows：
 
-Download latest [exe](https://github.com/skye0207/legacyGUI/releases/tag/v1.0.0) package from [release](https://github.com/skye0207/legacyGUI/releases/tag/v1.0.0).
+Download latest [exe](https://github.com/skye0207/legacyGUI/releases/tag/v1.0.0) package from [release](https://github.com/skye0207/legacyGUI/releases/tag/v1.0.0)[or [gitee](https://gitee.com/skyebaobao/legacyGUI/releases/v1.0.0) in China].
 
 ### Mac：
-Download latest [dmg](https://github.com/skye0207/legacyGUI/releases/tag/v1.0.0) package from [release](https://github.com/skye0207/legacyGUI/releases/tag/v1.0.0) [or [gitee](https://gitee.com/skyebaobao/legacyGUI/releases/v1.0.0) in China]
+Download latest [dmg](https://github.com/skye0207/legacyGUI/releases/tag/v1.0.0) package from [release](https://github.com/skye0207/legacyGUI/releases/tag/v1.0.0).
 
 ### Linux：
-Download latest [AppImage](https://github.com/skye0207/legacyGUI/releases/tag/v1.0.0) package from [release](https://github.com/skye0207/legacyGUI/releases/tag/v1.0.0) [or [gitee](https://gitee.com/skyebaobao/legacyGUI/releases/v1.0.0) in China]
+Download latest [AppImage](https://github.com/skye0207/legacyGUI/releases/tag/v1.0.0) package from [release](https://github.com/skye0207/legacyGUI/releases/tag/v1.0.0) [or [gitee](https://gitee.com/skyebaobao/legacyGUI/releases/v1.0.0) in China].
 
 
 ## Dev Build Setup：
