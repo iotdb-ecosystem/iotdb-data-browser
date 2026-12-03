@@ -92,7 +92,10 @@
       <el-container class="main">
         <el-container class="mainContent">
           <iotdb-browser v-if="theLink.host" :link="theLink" :database="theDB" :key="profileKey(theLink) + theDB"></iotdb-browser>
-          
+          <div class="emptyState" v-else-if="!drawer">
+            <p class="emptyTitle">还没有选择连接</p>
+            <p class="emptyHint">先点击左侧「新建连接」添加一个 IoTDB 服务，或用「切换」选择已有连接。</p>
+          </div>
         </el-container>
          <el-footer> 
           
