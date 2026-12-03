@@ -1,5 +1,7 @@
 # IoTDB Data Browser
 
+English | [中文](README_ZH.md)
+
 Desktop application for browsing Apache IoTDB data and running SQL against it through the IoTDB REST API (Tree REST v2 and Table REST v1).
 
 [![CI](https://github.com/iotdb-ecosystem/iotdb-data-browser/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/iotdb-ecosystem/iotdb-data-browser/actions/workflows/ci.yml)
@@ -39,7 +41,7 @@ npm start
 npm test
 ```
 
-No running IoTDB is required. The suite starts a throwaway HTTP server, replays Tree and Table REST payloads, and checks routing, paging SQL, identifier validation, error mapping and INT64 decoding. `npm run test:iotdb:live` is the opt-in counterpart that talks to a real server, configured through `IOTDB_REST_URL`, `IOTDB_USER` and `IOTDB_PASSWORD`.
+CI runs `npm ci` and `npm test` on Node 20.x and 22.x - nothing else, so no Electron packaging and no desktop session are involved. No running IoTDB is required either: the suite starts a throwaway HTTP server, replays Tree and Table REST payloads, and checks routing, paging SQL, identifier validation, error mapping and INT64 decoding. `npm run test:iotdb:live` is the opt-in counterpart that talks to a real server, configured through `IOTDB_REST_URL`, `IOTDB_USER` and `IOTDB_PASSWORD`.
 
 ## Configuration
 
@@ -81,8 +83,8 @@ Table databases use plain names such as `factory` and the same `SELECT * FROM se
 
 ## Project status
 
-Independent project - no affiliation with, or endorsement by, the Apache Software Foundation, Apache IoTDB or Timecho.
+Independent project. Maintained here; contributions and adoption inquiries are welcome.
 
 ## License
 
-CC0 1.0 Universal, see [LICENSE.md](LICENSE.md). The code base began as a 2021 community desktop GUI project by *skye*, released under CC0-1.0, and was later adapted here into an IoTDB data browser.
+Apache-2.0, see [LICENSE](LICENSE). Derived from a 2021 community desktop GUI project by *skye* published under CC0-1.0, whose text is kept verbatim in [licenses/CC0.txt](licenses/CC0.txt); see [NOTICE](NOTICE).

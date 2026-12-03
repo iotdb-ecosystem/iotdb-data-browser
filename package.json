@@ -19,7 +19,7 @@
     "rest-api"
   ],
   "author": "skye0207",
-  "license": "CC0-1.0",
+  "license": "Apache-2.0",
   "devDependencies": {
     "electron-builder": "^22.9.1",
     "electron": "^11.1.1"
