@@ -32,8 +32,8 @@
     "json-bigint": "^1.0.0"
   },
   "build": {
-    "appId": "com.skype.legacygui",
-    "productName": "legacyGUI",
+    "appId": "org.iotdb-ecosystem.databrowser",
+    "productName": "IoTDB Data Browser",
     "win": {
       "icon": "build/icons/logo1.ico",
       "target": [

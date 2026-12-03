@@ -3,7 +3,7 @@
 const sessionPasswords = new Map()
 
 function linkKey(link) {
-    const parts = [link.backend || 'existing', link.host, String(link.port)]
+    const parts = [link.backend || 'iotdb', link.host, String(link.port)]
     if (link.backend === 'iotdb') parts.push(link.scheme, link.model, link.user)
     return JSON.stringify(parts)
 }

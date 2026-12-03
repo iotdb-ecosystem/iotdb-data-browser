@@ -20,7 +20,7 @@ Desktop application for browsing Apache IoTDB data and running SQL against it th
 | 2.x | Tree | REST v2: `/rest/v2/query`, `/rest/v2/nonQuery` over HTTP or HTTPS | 20 or newer (CI: 20.x, 22.x) |
 | 2.x | Table | REST v1: `/rest/table/v1/query`, `/rest/table/v1/nonQuery` over HTTP or HTTPS | 20 or newer (CI: 20.x, 22.x) |
 
-The application window runs on Electron 11.5, pinned in `package.json` and installed by `npm ci`. The connection dialog also still offers the generic `existing` REST provider inherited from the original project; it is outside the IoTDB path documented here and is not covered by the tests.
+The application window runs on Electron 11.5, pinned in `package.json` and installed by `npm ci`.
 
 ## Build
 
@@ -71,7 +71,7 @@ Password  ******
 ## Usage
 
 1. Run `npm start`.
-2. Click `+`, choose **Apache IoTDB**, fill in the profile above.
+2. Click **新建连接** (new connection) and fill in the profile above.
 3. Select a database and an object for the data grid, or type a statement in the SQL tab:
 
 ```sql

@@ -20,7 +20,7 @@
 | 2.x | Tree | REST v2：`/rest/v2/query`、`/rest/v2/nonQuery`，HTTP 或 HTTPS | 20 或更高（CI：20.x、22.x） |
 | 2.x | Table | REST v1：`/rest/table/v1/query`、`/rest/table/v1/nonQuery`，HTTP 或 HTTPS | 20 或更高（CI：20.x、22.x） |
 
-应用窗口运行在 Electron 11.5 上，版本固定在 `package.json` 中并由 `npm ci` 安装。连接对话框仍保留从原项目继承的通用 `existing` REST 提供方；它不在本文档描述的 IoTDB 路径内，也不在测试覆盖范围内。
+应用窗口运行在 Electron 11.5 上，版本固定在 `package.json` 中并由 `npm ci` 安装。
 
 ## 构建
 
@@ -71,7 +71,7 @@ Password  ******
 ## 用法
 
 1. 执行 `npm start`。
-2. 点击 `+`，选择 **Apache IoTDB**，填写上面的连接配置。
+2. 点击 **新建连接**，填写上面的连接配置。
 3. 选择数据库与对象查看数据表格，或在 SQL 页签中输入语句：
 
 ```sql
