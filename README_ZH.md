@@ -18,7 +18,7 @@
 | | |
 | --- | --- |
 | <img src="docs/screenshots/01-connect.png" width="100%" /> | <img src="docs/screenshots/02-browse.png" width="100%" /> |
-| **连接** - 抽屉中保存的连接、IoTDB 版本与数据库。 | **浏览** - 数据库下的设备列表与分页数据表格。 |
+| **连接** - 配置 IoTDB 地址：协议、主机、端口、账号与数据模型。 | **浏览** - 数据库下的设备列表与分页数据表格。 |
 | <img src="docs/screenshots/03-sql-console.png" width="100%" /> | <img src="docs/screenshots/04-schema.png" width="100%" /> |
 | **控制台** - 执行语句并查看结果表格。 | **结构** - 选中设备背后的时间序列。 |
 

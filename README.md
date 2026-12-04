@@ -18,7 +18,7 @@ Desktop application for browsing Apache IoTDB data and running SQL against it th
 | | |
 | --- | --- |
 | <img src="docs/screenshots/01-connect.png" width="100%" /> | <img src="docs/screenshots/02-browse.png" width="100%" /> |
-| **Connect** - saved profiles, their IoTDB version and databases, in the drawer. | **Browse** - the devices under a database, with the paged data grid behind. |
+| **Connect** - point the app at an IoTDB endpoint: protocol, host, port, credentials and data model. | **Browse** - the devices under a database, with the paged data grid behind. |
 | <img src="docs/screenshots/03-sql-console.png" width="100%" /> | <img src="docs/screenshots/04-schema.png" width="100%" /> |
 | **SQL console** - run a statement and read the result grid. | **Schema** - the timeseries behind the selected device. |
 
