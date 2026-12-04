@@ -13,6 +13,15 @@ Desktop application for browsing Apache IoTDB data and running SQL against it th
 - The data grid pages through one object 20 rows at a time with `ORDER BY time ... LIMIT 21 OFFSET n` - the extra row only tells the UI whether a next page exists - plus an optional newest-first order and a time-range filter.
 - The SQL console runs arbitrary statements; a response is capped at 8 MiB and INT64 values are parsed as strings, so timestamps beyond `Number.MAX_SAFE_INTEGER` survive intact.
 
+## Screenshots
+
+| | |
+| --- | --- |
+| <img src="docs/screenshots/01-connect.png" width="100%" /> | <img src="docs/screenshots/02-browse.png" width="100%" /> |
+| **Connect** - saved profiles, their IoTDB version and databases, in the drawer. | **Browse** - the devices under a database, with the paged data grid behind. |
+| <img src="docs/screenshots/03-sql-console.png" width="100%" /> | <img src="docs/screenshots/04-schema.png" width="100%" /> |
+| **SQL console** - run a statement and read the result grid. | **Schema** - the timeseries behind the selected device. |
+
 ## Compatibility
 
 | IoTDB version | Data model | REST protocol | Node.js |

@@ -13,6 +13,15 @@
 - 数据表格每次按 20 行翻页，使用 `ORDER BY time ... LIMIT 21 OFFSET n`——多取的一行只用于判断是否还有下一页——并支持可选的时间倒序与时间范围筛选。
 - SQL 控制台可执行任意语句；单次响应上限 8 MiB，INT64 以字符串解析，因此超出 `Number.MAX_SAFE_INTEGER` 的时间戳也不会失真。
 
+## 界面截图
+
+| | |
+| --- | --- |
+| <img src="docs/screenshots/01-connect.png" width="100%" /> | <img src="docs/screenshots/02-browse.png" width="100%" /> |
+| **连接** - 抽屉中保存的连接、IoTDB 版本与数据库。 | **浏览** - 数据库下的设备列表与分页数据表格。 |
+| <img src="docs/screenshots/03-sql-console.png" width="100%" /> | <img src="docs/screenshots/04-schema.png" width="100%" /> |
+| **控制台** - 执行语句并查看结果表格。 | **结构** - 选中设备背后的时间序列。 |
+
 ## 兼容性
 
 | IoTDB 版本 | 数据模型 | REST 协议 | Node.js |
